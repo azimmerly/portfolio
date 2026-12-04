@@ -48,10 +48,10 @@ export const ProjectList = () => (
       >
         <ImageCarousel altLabel={project.title} images={project.images} />
         <div className="flex flex-1 flex-col p-4 lg:p-6">
-          <h2 className="text-lg font-semibold text-neutral-900 dark:text-white">
+          <h2 className="text-xl font-semibold text-neutral-900 dark:text-white">
             {project.title}
           </h2>
-          <ul className="mt-2.5 flex flex-wrap gap-1.5">
+          <ul className="mt-3.5 flex flex-wrap gap-1.5">
             {project.tech.map((tech) => (
               <li
                 key={tech}
@@ -61,10 +61,10 @@ export const ProjectList = () => (
               </li>
             ))}
           </ul>
-          <p className="mt-4.5 text-sm leading-relaxed text-neutral-500 dark:text-neutral-300">
+          <p className="mt-5 text-sm leading-relaxed text-neutral-500 dark:text-neutral-300">
             {project.description}
           </p>
-          <div className="mt-auto flex items-center gap-4 pt-4.5">
+          <div className="mt-auto flex items-center gap-4 pt-5.5">
             <Link
               href={project.link}
               target="_blank"
