@@ -40,7 +40,7 @@ export const ImageCarousel = ({ altLabel, images }: ImageCarouselProps) => {
                 fill
                 draggable={false}
                 placeholder="blur"
-                priority={index === 0}
+                preload={index === 0}
                 className="object-cover object-top"
                 sizes="(max-width: 1024px) 100vw, 552px"
               />
